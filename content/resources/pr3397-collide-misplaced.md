@@ -2,7 +2,7 @@
 content_type: resource
 description: ''
 draft: false
-file: /ol-ocw-studio-app-local/courses/17.01-fall-2020/pr3397-collide.pdf
+file: /ol-ocw-studio-app-local/courses/anim100-finding-nemo-fall-2020/pr3397-collide.pdf
 file_type: application/pdf
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 resourcetype: Document
